@@ -1,0 +1,56 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>METHOD DOM JAVASCRIPT</h1>
+
+    <!-- <p><i>penjelasan DOM</i></p>
+    <p id="demo">Halo dunia!</p>
+
+    <p>Paragraf 1</p>
+    <p>Paragraf 2</p>
+
+    <p class="text">Hallo</p>
+    <p class="text">Selamat Datang</p>
+
+    <p class="contoh">Paragraf Pertama</p>
+    <p class="contoh">Paragraf Kedua</p>
+
+    <p class="contoh">Paragraf 1</p>
+    <p class="contoh">Paragraf 2</p>
+
+    <div id="kontainer"></div> -->
+
+    <div id="kontainer">
+        <p id="hapus">Paragraf ini akan dihapus</p>
+    </div>
+
+    <script>
+        // let elemen = document.getElementById("demo");
+        // elemen.style.color = "red";
+
+        // let daftar = document.getElementsByTagName("p");
+        // daftar[2].style.color = "blue";
+
+        // let daftar = document.getElementsByClassName("text");
+        // daftar[1].style.fontWeight = "bold";
+
+        // let elemen = document.querySelector(".contoh");
+        // elemen.style.color = "green";
+
+        // let elemen = document.querySelectorAll(".contoh");
+        // elemen.forEach(e => e.style.color = "purple");
+
+        // let p = document.createElement("paragraf");
+        // p.textContent = "paragraf baru dibuat!";
+        // document.getElementById("kontainer").appendChild(p);
+
+        let kontainer = document.getElementById("kontainer");
+        let target = document.getElementById("hapus");
+        kontainer.removeChild(target);
+    </script>
+</body>
+</html>
